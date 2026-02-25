@@ -1,0 +1,75 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(240, 240, 240);
+    margin: 0;
+}
+
+/* Header */
+#top {
+    background-color: rgb(200, 16, 46);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px;
+}
+
+/* Form */
+form {
+    background-color: rgb(255, 255, 255);
+    width: 900px;
+    margin: 30px auto;   /* THIS centers it */
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* Table */
+table {
+    width: 100%;
+}
+
+tr {
+    height: 50px;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* Textarea */
+textarea {
+    width: 95%;
+    padding: 8px;
+}
+
+/* Radio and Checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+    margin-left: 10px;
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="reset"] {
+    background-color: rgb(200, 16, 46);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 8px 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: rgb(160, 10, 35);
+}
+
+/* Footer */
+#bottom {
+    background-color: rgb(50, 50, 50);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
